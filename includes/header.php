@@ -20,7 +20,7 @@ function nav_link(string $href, string $label, string $key, string $page): void 
 <meta property="og:title" content="<?= e($title) ?>">
 <meta property="og:description" content="<?= e($desc) ?>">
 <?php if ($heroImg): ?><meta property="og:image" content="<?= e($heroImg) ?>"><?php endif; ?>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230a0a0b'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%2338b6ff' font-family='Arial' font-weight='bold'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23111318'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23ffffff' font-family='Arial' font-weight='bold'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/style.css">
 <script type="application/ld+json">
 <?= json_encode([

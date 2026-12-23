@@ -54,7 +54,7 @@ admin_head('Vehicle Gallery', 'Upload real Nami Vigo EV photos. Tick “hero” 
     <option value="exterior">Exterior</option><option value="interior">Interior</option></select></div>
   <?php field('Caption', 'caption', ''); field('Sort Order', 'sort_order', 0, 'number'); ?>
   <div class="field"><label>Hero image</label>
-    <label style="text-transform:none;letter-spacing:0;color:#fff"><input type="checkbox" name="is_hero" value="1" style="width:auto"> Use as homepage hero</label></div>
+    <label style="text-transform:none;letter-spacing:0;color:var(--ink)"><input type="checkbox" name="is_hero" value="1" style="width:auto"> Use as homepage hero</label></div>
 </div>
 <p style="margin-top:20px"><button class="btn" type="submit">Upload Photo</button></p>
 </form></div>

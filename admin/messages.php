@@ -18,7 +18,7 @@ admin_head('Contact Messages', 'Messages submitted through the contact page.');
 <?php else: ?>
 <div style="overflow-x:auto"><table><tr><th>From</th><th>Message</th><th>Received</th><th></th></tr>
 <?php foreach ($rows as $m): ?>
-<tr<?= $m['is_read'] ? '' : ' style="background:rgba(56,182,255,.06)"' ?>>
+<tr<?= $m['is_read'] ? '' : ' style="background:var(--blue-soft)"' ?>>
 <td><strong><?= e($m['name']) ?></strong><br><span style="color:var(--grey)"><?= e($m['email']) ?><br><?= e($m['phone']) ?></span></td>
 <td><?= nl2br(e($m['message'])) ?></td><td><?= e(substr($m['created_at'],0,16)) ?></td>
 <td style="white-space:nowrap">

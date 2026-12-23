@@ -57,10 +57,12 @@ Statuses: Pending / Confirmed / Rejected / Completed / Cancelled.
 
 ## Design system
 
-Porsche/Mercedes/Tesla editorial: deep black/charcoal, pure white, metallic silver,
-subtle electric-blue accent; large headlines, generous whitespace, restrained reveal
+Light editorial luxury (redesigned 2026-12-23 after owner feedback): white / warm
+off-white canvas, near-black ink, silver-grey hairlines, ONE electric-blue accent
+(#2563EB) for booking CTAs; black only as deliberate bands (footer, weekly package,
+price summary). Large headlines, generous whitespace, restrained reveal
 animations, floating WhatsApp button, mobile-first booking. The supplied white-background
-vehicle photo is presented in an elegant white framed panel on dark — never stretched.
+white vehicle photo sits integrated on the white canvas with a soft ground shadow — never stretched, no framed box.
 
 ## Security
 

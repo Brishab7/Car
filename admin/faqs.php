@@ -30,7 +30,7 @@ admin_head('FAQs', 'Booking, deposit, licence, charging, mileage, cancellation a
 <?php field('Question', 'question', $edit['question'] ?? '', 'text', true, 'required');
       field('Answer', 'answer', $edit['answer'] ?? '', 'textarea', true, 'required');
       field('Sort Order', 'sort_order', $edit['sort_order'] ?? 0, 'number'); ?>
-<div class="field"><label>Published</label><label style="text-transform:none;letter-spacing:0;color:#fff">
+<div class="field"><label>Published</label><label style="text-transform:none;letter-spacing:0;color:var(--ink)">
 <input type="checkbox" name="is_published" value="1" <?= !$edit || $edit['is_published'] ? 'checked' : '' ?> style="width:auto"> Show on website</label></div>
 </div>
 <p style="margin-top:20px"><button class="btn" type="submit">Save FAQ</button>

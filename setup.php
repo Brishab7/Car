@@ -72,7 +72,7 @@ if (!$installed && $_SERVER['REQUEST_METHOD'] === 'POST') {
   <p><a class="btn btn-primary" href="admin/login.php">Go to Admin Login</a></p>
 <?php elseif ($done): ?>
   <div class="alert alert-ok" style="margin-top:30px">Installation complete — packages, FAQs and settings seeded.</div>
-  <p style="color:var(--silver);margin-bottom:26px"><strong style="color:#fff">Now delete setup.php</strong>, then log in and add your vehicle photos, specifications and contact details.</p>
+  <p style="color:var(--muted);margin-bottom:26px"><strong style="color:var(--ink)">Now delete setup.php</strong>, then log in and add your vehicle photos, specifications and contact details.</p>
   <p><a class="btn btn-primary" href="admin/login.php">Go to Admin Login</a> <a class="btn btn-ghost" href="index.php">View Website</a></p>
 <?php else: ?>
   <?php foreach ($errors as $err): ?><div class="alert alert-error" style="margin-top:24px"><?= e($err) ?></div><?php endforeach; ?>

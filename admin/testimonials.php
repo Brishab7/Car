@@ -32,7 +32,7 @@ admin_head('Testimonials', 'Add real customer reviews only — the homepage sect
       field('Quote', 'quote', $edit['quote'] ?? '', 'textarea', true, 'required');
       field('Rating (1–5)', 'rating', $edit['rating'] ?? 5, 'number', false, 'min="1" max="5"');
       field('Sort Order', 'sort_order', $edit['sort_order'] ?? 0, 'number'); ?>
-<div class="field"><label>Published</label><label style="text-transform:none;letter-spacing:0;color:#fff">
+<div class="field"><label>Published</label><label style="text-transform:none;letter-spacing:0;color:var(--ink)">
 <input type="checkbox" name="is_published" value="1" <?= !$edit || $edit['is_published'] ? 'checked' : '' ?> style="width:auto"> Show on homepage</label></div>
 </div>
 <p style="margin-top:20px"><button class="btn" type="submit">Save Testimonial</button>

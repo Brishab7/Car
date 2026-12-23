@@ -46,7 +46,7 @@ admin_head('Rental Packages', 'Prices here update the website and booking form i
       field('Highlights (one per line)', 'highlights', $edit['highlights'] ?? '', 'textarea', true);
       field('Sort Order', 'sort_order', $edit['sort_order'] ?? 0, 'number'); ?>
 <div class="field"><label>Active on website</label>
-  <label style="text-transform:none;letter-spacing:0;color:#fff"><input type="checkbox" name="is_active" value="1"
+  <label style="text-transform:none;letter-spacing:0;color:var(--ink)"><input type="checkbox" name="is_active" value="1"
     <?= !$edit || $edit['is_active'] ? 'checked' : '' ?> style="width:auto"> Show this package</label></div>
 </div>
 <p style="margin-top:20px"><button class="btn" type="submit"><?= $edit ? 'Save Changes' : 'Add Package' ?></button>
