@@ -1,0 +1,6 @@
+<FilesMatch "\.(php|phtml|phar|cgi|pl|asp|aspx|shtml)$">
+Require all denied
+Deny from all
+</FilesMatch>
+Options -ExecCGI
+php_flag engine off
