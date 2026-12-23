@@ -97,10 +97,10 @@ section:not(.light) .card{background:var(--white)}
 .pkg li::before{content:"";position:absolute;left:2px;top:17px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
 .pkg .badge{position:absolute;top:-13px;left:34px;background:var(--blue);color:#fff;
   padding:6px 16px;border-radius:999px;font-size:.64rem;letter-spacing:.24em;font-weight:700;text-transform:uppercase;white-space:nowrap}
-.pkg.featured{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 34px 70px rgba(17,19,24,.22)}
-.pkg.featured .price{color:#fff}
-.pkg.featured .days{color:#a7adb8}
-.pkg.featured li{color:#c9ccd1;border-color:rgba(255,255,255,.14)}
+.pkg.featured{background:#EFF5FF;color:var(--ink);border:2px solid var(--blue);box-shadow:0 24px 50px rgba(37,99,235,.16)}
+.pkg.featured .price{color:var(--ink)}
+.pkg.featured .days{color:var(--blue)}
+.pkg.featured li{color:#3c4149;border-color:#d7e4fb}
 .pkg.featured .btn-primary{background:var(--blue)}
 .pkg.best{border:1.5px solid var(--blue)}
 .pkg .btn{justify-content:center;width:100%}
